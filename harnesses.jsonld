@@ -11,7 +11,7 @@
     "name": "Ryan Alberts",
     "url": "https://github.com/RyanAlberts"
   },
-  "dateModified": "2026-12-20",
+  "dateModified": "2026-12-27",
   "keywords": [
     "agent harness",
     "AI agents",
@@ -300,11 +300,11 @@
         "position": 23,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "Kilo Code",
-          "url": "https://github.com/Kilo-Org/kilocode",
-          "description": "VS Code extension and CLI in the Cline/Roo-Code lineage — a natural pick now that Roo-Code is archived upstream. The **harness** is an approval-gated autonomous-mode loop with a provider/tool marketplace; the IDE is the shell.",
+          "name": "Grok Build",
+          "url": "https://github.com/xai-org/grok-build",
+          "description": "SpaceXAI's terminal coding agent. The **harness** is a Rust agent runtime that edits files, runs shell commands, searches the web, and keeps workspace checkpoints; it runs in a full-screen TUI, headless for scripts and CI, or inside editors over the Agent Client Protocol. The public repo is synced from the company monorepo.",
           "applicationCategory": "DeveloperApplication",
-          "keywords": "mcp, cli, ide, typescript"
+          "keywords": "browser, cli, tui, rust"
         }
       },
       {
@@ -312,11 +312,11 @@
         "position": 24,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "Grok Build",
-          "url": "https://github.com/xai-org/grok-build",
-          "description": "SpaceXAI's terminal coding agent. The **harness** is a Rust agent runtime that edits files, runs shell commands, searches the web, and keeps workspace checkpoints; it runs in a full-screen TUI, headless for scripts and CI, or inside editors over the Agent Client Protocol. The public repo is synced from the company monorepo.",
+          "name": "Kilo Code",
+          "url": "https://github.com/Kilo-Org/kilocode",
+          "description": "VS Code extension and CLI in the Cline/Roo-Code lineage — a natural pick now that Roo-Code is archived upstream. The **harness** is an approval-gated autonomous-mode loop with a provider/tool marketplace; the IDE is the shell.",
           "applicationCategory": "DeveloperApplication",
-          "keywords": "browser, cli, tui, rust"
+          "keywords": "mcp, cli, ide, typescript"
         }
       },
       {
@@ -336,11 +336,11 @@
         "position": 26,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "Prime Agent",
-          "url": "https://github.com/PrimeIntellect-ai/prime-agent",
-          "description": "Prime Intellect's self-improving coding and research agent. The **harness** is a recursive language model loop (context as a variable, sub-agents as function calls inside a persistent IPython REPL) plus a Continual Harness that lets the agent create, read, update, and delete its own prompts, skills, memory, and sub-agents mid-run; daemon-backed sessions survive a closed terminal, and autonomous mode runs on turn, token, and time budgets. 95.5% on ARC-AGI-3 with Opus 5; the terminal UI is the shell.",
+          "name": "jcode",
+          "url": "https://github.com/1jehuang/jcode",
+          "description": "Rust terminal coding agent pitched as the most RAM-efficient **harness** in its class; MCP support, multi-provider (Claude/OpenAI).",
           "applicationCategory": "DeveloperApplication",
-          "keywords": "memory, multi-agent, cli, typescript"
+          "keywords": "mcp, memory, provider-agnostic, cli, rust"
         }
       },
       {
@@ -348,11 +348,11 @@
         "position": 27,
         "item": {
           "@type": "SoftwareApplication",
-          "name": "jcode",
-          "url": "https://github.com/1jehuang/jcode",
-          "description": "Rust terminal coding agent pitched as the most RAM-efficient **harness** in its class; MCP support, multi-provider (Claude/OpenAI).",
+          "name": "Prime Agent",
+          "url": "https://github.com/PrimeIntellect-ai/prime-agent",
+          "description": "Prime Intellect's self-improving coding and research agent. The **harness** is a recursive language model loop (context as a variable, sub-agents as function calls inside a persistent IPython REPL) plus a Continual Harness that lets the agent create, read, update, and delete its own prompts, skills, memory, and sub-agents mid-run; daemon-backed sessions survive a closed terminal, and autonomous mode runs on turn, token, and time budgets. 95.5% on ARC-AGI-3 with Opus 5; the terminal UI is the shell.",
           "applicationCategory": "DeveloperApplication",
-          "keywords": "mcp, memory, provider-agnostic, cli, rust"
+          "keywords": "memory, multi-agent, cli, typescript"
         }
       },
       {
